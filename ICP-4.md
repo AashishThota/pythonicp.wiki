@@ -42,6 +42,6 @@ In this problem we used Support vector classifier with rbf kernal option where i
 ![](https://github.com/AashishThota/pythonicp/blob/master/icp4/output/Screenshot%20(119).png?raw=true)
 
 
-**Video link ** : 
+**Video link** : 
 
 [Icp 4 Video](https://www.youtube.com/watch?v=DQ3WQI9SuwY)
