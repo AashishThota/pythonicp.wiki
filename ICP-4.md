@@ -1,4 +1,6 @@
+
 **Name** : Aashish Thota
+
 **Class Id** : 37
 
 **Cross Validation**: 
@@ -12,7 +14,7 @@ We train our classifier on a dataset called training data. And when try to find 
 ***
 
 The first Problem asked us to apply naive bayes classifier on a given data set and find the accuracy of that classifier.
-We have applied Naive bayes classifier by using sklearn package. Here we used GuassianNB classifier. We trained the classifier on training data and then predicted values for the test data. we found that the accuracy is .
+We have applied Naive bayes classifier by using sklearn package. Here we used GuassianNB classifier. We trained the classifier on training data and then predicted values for the test data. we found that the accuracy is  0.9.
 Naive bayes has an assumption that there is no relation between input feature set.
 
 **Code & Output** : 
@@ -23,7 +25,7 @@ Naive bayes has an assumption that there is no relation between input feature se
 
 ***
 
-In this problem we used Linear Support vector classifier to classify the data. And we found that the accuracy is . In works better than Naive Bayes because it has no underlying assumption. 
+In this problem we used Linear Support vector classifier to classify the data. And we found that the accuracy is . In works better than Naive Bayes because it has no underlying assumption. The accuracy for this classifier is 0.933 
 
 **Code & Output** : 
 
@@ -33,13 +35,13 @@ In this problem we used Linear Support vector classifier to classify the data. A
 
 ***
 
-In this problem we used Support vector classifier with rbf kernal option where it classifies the data in non linear fashion. 
+In this problem we used Support vector classifier with rbf kernal option where it classifies the data in non linear fashion. The accuracy for this classifier is 0.966
 
 **Code & Output** : 
 
 ![](https://github.com/AashishThota/pythonicp/blob/master/icp4/output/Screenshot%20(119).png?raw=true)
 
 
-**Video link **: 
+**Video link ** : 
 
 [Icp 4 Video](https://www.youtube.com/watch?v=DQ3WQI9SuwY)
